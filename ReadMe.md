@@ -6,22 +6,28 @@ An executive, monochrome (black-and-white) **Power BI** analytical report built 
 
 ## 📊 Dashboard Architecture (4 Pages)
 
+![Landing Page](Landing%20Page.png)
+
 All four pages share an identical structural template, strict black-and-white visual hierarchy, and interactive DAX-driven filtering:
 
 1. **01. Sales & Profit Overview**
    - Executive KPI summary: Total Sales ($120.0M), Operating Profit ($47.2M), Operating Margin (39.31%), Units Sold (2.48M), and Total Invoice Records (9,641).
    - Time-series trends, quarterly/monthly performance, and top-level profitability breakdowns.
+![01. Sales & Profit](Sales.png)
 
 2. **02. Products & Pricing**
    - Product-level revenue, unit volume, pricing analysis (`Price per Unit`), and operating margin comparison across all 6 product lines.
    - Interactive **Top Product Ranking by Total Revenue** table.
+   ![02. Products & Pricing](Products.png)
 
 3. **03. Retailers & Channels**
    - Performance breakdown across the 6 active retailers (`West Gear`, `Foot Locker`, `Sports Direct`, etc.).
    - Channel analysis (`Online`, `Outlet`, `In-store`) featuring **Total Sales & Operating Profit by Retailer**, transaction share, and a formatted **Sales Method Matrix** showing weighted operating margins.
+   ![03. Retailers & Channels](Retailers%26Sales%20Channels.png)
 
 4. **04. Geography & Data Audit**
    - Regional, state (50), and city (52) revenue and profit coverage, including **Top 10 States** and **Top 10 Cities** rankings.
+   - ![04. Geography & Data Audit](Geography.png)
    - **Data Audit & Quality Checks:** Tracks scale-corrected records (`Scale Fixed Rows`: 5,758 / 59.72%), variance impact (`Sales Scale Variance`: $30,176,208 by sales method), and documents edge-case records (`Zero Sale Rows`: 4 rows in Midwest / Nebraska).
 
 ---
@@ -68,6 +74,3 @@ All four pages share an identical structural template, strict black-and-white vi
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
